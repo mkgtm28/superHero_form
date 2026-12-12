@@ -6,11 +6,11 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(30deg, #ff9999 50%, #6699ff 50%)
+  background: url(../assets/background.jfif) no-repeat center/cover;
 }
 
 .form-wrap {
-  background-color: white;
+  background: linear-gradient(to right, rgb(173, 98, 98) , rgb(52, 52, 103));
   width: 400px;
   padding: 20px;
   border: 1px solid black;
